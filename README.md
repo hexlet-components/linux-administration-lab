@@ -14,6 +14,8 @@
 
 </div>
 
+[Versión en español](README.es.md)
+
 Компонент создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=linux-administration-lab), образовательного проекта.
 
 Комплект нужен студенту курса Хекслета [«Администрирование Linux»](https://ru.hexlet.io/courses/linux-administration). Он работает внутри отдельной расходной Ubuntu 24.04 LTS с systemd и содержит готовое HTTP-приложение и подготовку учебных состояний. Для прохождения курса код Python писать и изменять не требуется. Уроки ссылаются на имена заданий, пути в _/opt/linux-lab_, учебные аккаунты и вывод `check`, поэтому их изменение расходится с текстом курса.

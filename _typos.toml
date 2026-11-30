@@ -1,0 +1,3 @@
+[files]
+# Испанский текст: словарь typos английский и принимает comando за опечатку.
+extend-exclude = ["README.es.md"]
