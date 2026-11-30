@@ -7,19 +7,22 @@ node = "26"
 "npm:@commitlint/cli" = "latest"
 "npm:@commitlint/config-conventional" = "latest"
 pkl = "latest"
+# Python той же ветки, что в госте Ubuntu 24.04, где комплект выполняется.
+python = "3.12"
+ruff = "0.17.6"
+# ty в бете, новая версия может добавить ошибок, поэтому версия закреплена.
+ty = "0.0.114"
 rumdl = "latest"
 typos = "latest"
 
 # Задачи проекта живут здесь, Makefile только проксирует make <задача> в mise run.
-# Первая настройка (AGENTS.md) ставит зависимости стека в setup перед hk install
-# и заполняет test.
 [tasks.setup]
 description = "Поставить зависимости и git-хуки"
 run = ["hk install"]
 
 [tasks.test]
-description = "Тесты стека"
-run = 'echo "test не настроен, см. AGENTS.md" >&2; exit 1'
+description = "Smoke-тесты комплекта, систему они не меняют"
+run = "python -m unittest discover -s tests -v"
 
 [tasks.check]
 description = "Все проверки, тот же набор, что гоняет CI"

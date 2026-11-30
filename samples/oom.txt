@@ -1,0 +1,2 @@
+Illustrative log, not an event recorded on this VM.
+Nov 14 12:00:00 linux-admin kernel: Out of memory: Killed process 4242 (example-worker) total-vm:65536kB, anon-rss:49152kB

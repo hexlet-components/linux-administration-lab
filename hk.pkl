@@ -9,6 +9,20 @@ local fast = new Mapping<String, Step> {
   ["rumdl"] = Builtins.rumdl
   ["typos"] = Builtins.typos
   ["jactionlint"] = Builtins.jactionlint
+  ["ruff"] {
+    glob = List("**/*.py")
+    check = "ruff check {{files}}"
+    fix = "ruff check --fix {{files}}"
+  }
+  ["ruff-format"] {
+    glob = List("**/*.py")
+    check = "ruff format --check {{files}}"
+    fix = "ruff format {{files}}"
+  }
+  ["ty"] {
+    glob = List("**/*.py")
+    check = "ty check --python-version 3.12"
+  }
 }
 
 local all = (fast) {
